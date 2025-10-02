@@ -42,6 +42,7 @@ def python_expression_tool(expression: str) -> PythonExpressionToolResult:
             "tuple": tuple,
             "set": set,
             "print": print,
+            "generate_permutations": _generate_permutations,
         }
         stdout = StringIO()
         with redirect_stdout(stdout):
